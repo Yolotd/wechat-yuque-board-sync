@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信 × 语雀 Board 知识库同步"
+  short_description: "从新账号接通微信、Board 和 Obsidian，设置检索与归档"
+  default_prompt: "使用 $wechat-yuque-board-sync 从我的当前环境开始，逐步核对账号、资料目录、微信收件与双向同步。"
